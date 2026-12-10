@@ -1,0 +1,11 @@
+project: savantenvs/simpleini
+target: fuzz_load_w
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_load_w/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_load_w
+    libfuzzer: true
+    timeout: 5
